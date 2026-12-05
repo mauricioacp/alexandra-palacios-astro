@@ -10,7 +10,7 @@ relatedServices: ["terapia-miofuncional", "terapia-articulacion"]
 
 Cuando tragamos, la lengua debería elevarse y presionar contra el paladar para empujar el alimento hacia la garganta. Es un movimiento que realizamos de forma automática miles de veces al día, no solo al comer, sino también al tragar saliva. Sin embargo, hay niños (y adultos) cuya lengua no hace este movimiento correctamente: en lugar de subir hacia el paladar, empuja hacia delante contra los dientes o se interpone entre ellos. Esto es lo que llamamos deglución atípica.
 
-Llevo más de 17 años tratando este problema en mi consulta y puedo decir que es una de las alteraciones más frecuentes que veo, especialmente en niños. Lo preocupante no es el acto de tragar en sí, sino todo lo que esa mala posición lingual provoca a largo plazo si no se corrige.
+Llevo más de 19 años tratando este problema en mi consulta y puedo decir que es una de las alteraciones más frecuentes que veo, especialmente en niños. Lo preocupante no es el acto de tragar en sí, sino todo lo que esa mala posición lingual provoca a largo plazo si no se corrige.
 
 ## ¿Por qué se produce?
 

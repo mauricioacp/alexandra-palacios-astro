@@ -1,5 +1,5 @@
 ---
-import { Mic, Brain, Utensils, Smile, ChevronDown, ChevronUp } from 'lucide-astro';
+import { Mic, Utensils, ChevronDown, ChevronUp } from 'lucide-astro';
 
 interface Subcategory {
   title: string;
@@ -11,6 +11,7 @@ interface Therapy {
   icon: any;
   title: string;
   slug: string;
+  tagline?: string;
   description: string;
   features?: string[];
   subcategories?: Subcategory[];
@@ -39,6 +40,7 @@ const therapies: Therapy[] = [
     icon: Mic,
     title: "Terapia Vocal",
     slug: "terapia-vocal",
+    tagline: "Ayudo a profesionales de la voz a llegar a final de semana con su voz de lunes.",
     description: "Entrenamiento diseñado para dar herramientas aplicadas en el día a día para profesionales de la voz o personas con alteraciones vocales causadas por una lesión o por problemas funcionales.",
     features: []
   },
@@ -59,20 +61,6 @@ const therapies: Therapy[] = [
         features: []
       }
     ]
-  },
-  {
-    icon: Smile,
-    title: "Terapia en Parálisis Facial",
-    slug: "paralisis-facial",
-    description: "Tratamiento para la recuperación de la movilidad y funcionalidad de la musculatura orofacial.",
-    features: []
-  },
-  {
-    icon: Brain,
-    title: "Terapia Neurológica",
-    slug: "terapia-neurologica",
-    description: "Tratamiento de recuperación del lenguaje y articulación para personas que presenten afasia o disartria tras ictus y/o enfermedad neurológica.",
-    features: ["Evaluación inicial", "Entrenamiento del lenguaje", "Estimulación oral", "Opción de grupos reducidos"]
   }
 ];
 ---
@@ -124,6 +112,12 @@ const therapies: Therapy[] = [
                     )}
                   </div>
 
+                  {therapy.tagline && (
+                    <p class="border-l-4 border-primary-500 pl-4 py-1 mb-4 text-lg font-medium text-gray-900 dark:text-white leading-snug">
+                      {therapy.tagline}
+                    </p>
+                  )}
+
                   <p class="text-gray-600 dark:text-gray-300 mb-4 leading-relaxed">
                     {therapy.description}
                   </p>
@@ -137,7 +131,7 @@ const therapies: Therapy[] = [
                     </svg>
                   </a>
 
-                  {therapy.features && (
+                  {therapy.features && therapy.features.length > 0 && (
                     <ul class="grid grid-cols-1 md:grid-cols-2 gap-2 mb-6">
                       {therapy.features.map((feature) => (
                         <li class="flex items-center space-x-2 text-sm text-gray-600 dark:text-gray-400">

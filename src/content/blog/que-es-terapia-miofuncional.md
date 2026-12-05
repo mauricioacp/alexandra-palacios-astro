@@ -12,7 +12,7 @@ La terapia miofuncional es una especialidad dentro de la logopedia que se centra
 
 Cuando alguno de estos músculos no funciona correctamente o no está coordinado con los demás, pueden aparecer problemas que afectan al día a día: dificultades para comer, respiración por la boca, problemas dentales o dificultades en la pronunciación.
 
-En mi consulta de Segovia llevo más de 17 años trabajando con pacientes de todas las edades que necesitan terapia miofuncional, y puedo decir que es una de las áreas de la logopedia que más resultados visibles ofrece.
+En mi consulta de Segovia llevo más de 19 años trabajando con pacientes de todas las edades que necesitan terapia miofuncional, y puedo decir que es una de las áreas de la logopedia que más resultados visibles ofrece.
 
 ## ¿Qué problemas trata la terapia miofuncional?
 

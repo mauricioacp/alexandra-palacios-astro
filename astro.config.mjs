@@ -11,6 +11,9 @@ export default defineConfig({
   redirects: {
     '/deglucion-infantil/': '/terapia-miofuncional/',
     '/disfagia-adultos/': '/terapia-miofuncional/',
+    // Servicios retirados (dic. 2026): se redirigen a la terapia más cercana
+    '/paralisis-facial/': '/terapia-miofuncional/',
+    '/terapia-neurologica/': '/terapia-miofuncional/',
   },
   integrations: [
     sitemap({

@@ -10,7 +10,7 @@ relatedServices: ["terapia-miofuncional", "terapia-vocal"]
 
 "¿Pero tú eres logopeda o foniatra? ¿Es lo mismo?" Es una pregunta que escucho constantemente, tanto de pacientes nuevos como de amigos y conocidos. Y la verdad es que la confusión es comprensible: ambos profesionales trabajamos con la voz y la comunicación, pero somos profesionales diferentes con formaciones distintas y funciones complementarias.
 
-Con más de 17 años como logopeda, he trabajado codo con codo con foniatras en innumerables casos. Entender qué hace cada uno y cuándo acudir a cada profesional puede ahorrarte tiempo, dinero y, sobre todo, asegurar que recibes el tratamiento más adecuado para tu problema.
+Con más de 19 años como logopeda, he trabajado codo con codo con foniatras en innumerables casos. Entender qué hace cada uno y cuándo acudir a cada profesional puede ahorrarte tiempo, dinero y, sobre todo, asegurar que recibes el tratamiento más adecuado para tu problema.
 
 ## ¿Qué es un logopeda?
 

@@ -43,11 +43,6 @@ export const faqData: FAQItem[] = [
     answer: "La disfagia en adultos se trabaja llevando a cabo un trabajo diario minucioso y específico de aprendizaje y automatización de pautas de alimentación, de posturas para favorecer la deglución y de realización de ejercicios de la musculatura oral para tonificarla y llegar a conseguir una dieta completamente normal con todos los volúmenes y texturas.",
     category: "tratamientos"
   },
-  {
-    question: "¿Qué es la rehabilitación facial y para qué sirve?",
-    answer: "La rehabilitación facial es una terapia para recuperar la función de la musculatura de la cara que ha perdido fuerza y movimiento.",
-    category: "tratamientos"
-  },
   
   // Proceso y Duración
   {
@@ -95,11 +90,6 @@ export const faqData: FAQItem[] = [
   {
     question: "¿Trata problemas de voz en profesionales (profesores, cantantes)?",
     answer: "Por supuesto, trabajo con profesionales de la voz para prevenir y tratar patologías vocales, mejorar la técnica vocal y mantener una voz sana.",
-    category: "especifico"
-  },
-  {
-    question: "¿Trabaja con pacientes con daño neurológico?",
-    answer: "Sí, tengo experiencia trabajando con pacientes que han sufrido ictus, traumatismos craneoencefálicos y otras afecciones neurológicas que afectan al lenguaje y la deglución.",
     category: "especifico"
   },
   {
