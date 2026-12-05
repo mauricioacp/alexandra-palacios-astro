@@ -10,7 +10,7 @@ relatedServices: ["terapia-articulacion", "terapia-miofuncional"]
 
 El frenillo lingual es esa membrana fina que une la parte inferior de la lengua con el suelo de la boca. Todos tenemos uno. El problema aparece cuando este frenillo es demasiado corto, demasiado grueso o se inserta demasiado cerca de la punta de la lengua, limitando su movilidad. Es lo que técnicamente llamamos anquiloglosia.
 
-Llevo más de 17 años evaluando y tratando pacientes con frenillo lingual corto, desde bebés recién nacidos hasta adultos, y hay algo que quiero dejar claro desde el principio: no todos los frenillos cortos necesitan cirugía, pero todos necesitan una valoración adecuada por parte de un profesional.
+Llevo más de 19 años evaluando y tratando pacientes con frenillo lingual corto, desde bebés recién nacidos hasta adultos, y hay algo que quiero dejar claro desde el principio: no todos los frenillos cortos necesitan cirugía, pero todos necesitan una valoración adecuada por parte de un profesional.
 
 ## ¿Cómo afecta un frenillo corto?
 

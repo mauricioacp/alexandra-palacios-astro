@@ -10,7 +10,7 @@ relatedServices: ["terapia-vocal", "terapia-articulacion"]
 
 Te levantas por la mañana y tu voz suena ronca. Llegas al final del día y apenas puedes hablar. Notas que tu voz ya no es la que era, que se cansa, que se quiebra, que te cuesta proyectarla. Si te identificas con alguna de estas situaciones, es posible que estés experimentando una disfonía.
 
-La disfonía es cualquier alteración de la voz en sus cualidades acústicas: tono, timbre, intensidad o duración. No es una enfermedad en sí misma, sino un síntoma que nos dice que algo no está funcionando correctamente en nuestro aparato fonador. Y como logopeda especializada en voz con más de 17 años de experiencia, quiero explicarte por qué ocurre, cuándo preocuparte y qué se puede hacer.
+La disfonía es cualquier alteración de la voz en sus cualidades acústicas: tono, timbre, intensidad o duración. No es una enfermedad en sí misma, sino un síntoma que nos dice que algo no está funcionando correctamente en nuestro aparato fonador. Y como logopeda especializada en voz con más de 19 años de experiencia, quiero explicarte por qué ocurre, cuándo preocuparte y qué se puede hacer.
 
 ## ¿Por qué se produce la disfonía?
 

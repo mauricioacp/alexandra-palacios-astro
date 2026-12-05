@@ -24,7 +24,7 @@ export const services: Service[] = [
     slug: "terapia-miofuncional",
     title: "Terapia Miofuncional: Deglución Infantil y Disfagia en Adultos",
     metaTitle: "Terapia Miofuncional en Segovia | Deglución y Disfagia | Alexandra Palacios",
-    metaDescription: "Especialista en terapia miofuncional en Segovia. Tratamiento de deglución infantil, aversión alimentaria y disfagia en adultos. +17 años de experiencia.",
+    metaDescription: "Especialista en terapia miofuncional en Segovia. Tratamiento de deglución infantil, aversión alimentaria y disfagia en adultos. +19 años de experiencia.",
     icon: "Utensils",
     shortDescription: "Especialidad en la reeducación de la musculatura orofacial, tratamiento de deglución infantil y disfagia en adultos.",
     fullDescription: `
@@ -33,8 +33,8 @@ export const services: Service[] = [
       <p>Cuando estos músculos no funcionan de forma coordinada o presentan debilidad, pueden aparecer problemas que afectan a la calidad de vida del paciente: dificultades para tragar, respiración bucal, maloclusiones dentarias o problemas de articulación del habla.</p>
 
       <h2>Mi enfoque de tratamiento</h2>
-      <p>Con más de 17 años de experiencia en logopedia clínica, he desarrollado un enfoque personalizado que combina la evaluación minuciosa de cada caso con un plan de intervención adaptado a las necesidades específicas del paciente.</p>
-      <p>Trabajo tanto con adultos como con niños. En el caso de los adultos, las alteraciones miofuncionales suelen estar asociadas a problemas de deglución (disfagia), parálisis facial o intervenciones quirúrgicas en la zona oral. En los niños, lo más frecuente es la deglución atípica, la respiración bucal y la aversión a ciertos alimentos.</p>
+      <p>Con más de 19 años de experiencia en logopedia clínica, he desarrollado un enfoque personalizado que combina la evaluación minuciosa de cada caso con un plan de intervención adaptado a las necesidades específicas del paciente.</p>
+      <p>Trabajo tanto con adultos como con niños. En el caso de los adultos, las alteraciones miofuncionales suelen estar asociadas a problemas de deglución (disfagia) o a intervenciones quirúrgicas en la zona oral. En los niños, lo más frecuente es la deglución atípica, la respiración bucal y la aversión a ciertos alimentos.</p>
       <p>Cada sesión dura 40 minutos e incluyo ejercicios específicos que el paciente puede practicar en casa para acelerar los resultados. El compromiso del paciente con el trabajo diario es fundamental para el éxito del tratamiento.</p>
 
       <h2>Disfagia en adultos</h2>
@@ -102,7 +102,7 @@ export const services: Service[] = [
       },
       {
         question: "¿La terapia miofuncional es solo para niños?",
-        answer: "No, trabajo con pacientes de todas las edades. En adultos es especialmente útil tras un ictus, cirugías orales, parálisis facial o cuando hay problemas de deglución asociados a enfermedades neurológicas."
+        answer: "No, trabajo con pacientes de todas las edades. En adultos es especialmente útil tras un ictus, cirugías orales o cuando hay problemas de deglución asociados a enfermedades neurológicas."
       },
       {
         question: "¿Cómo se trata la disfagia en adultos?",
@@ -133,7 +133,7 @@ export const services: Service[] = [
         answer: "Los primeros cambios suelen notarse a partir de las 3-4 primeras sesiones, siempre que el paciente sea constante con los ejercicios en casa. La mejoría es gradual y progresiva."
       }
     ],
-    relatedServices: ["paralisis-facial", "terapia-neurologica", "terapia-articulacion"],
+    relatedServices: ["terapia-vocal", "terapia-articulacion"],
     priceReference: "Evaluación: 60€ | Sesiones: desde 40€/sesión"
   },
 
@@ -141,11 +141,12 @@ export const services: Service[] = [
     slug: "terapia-vocal",
     title: "Terapia Vocal y Entrenamiento de Voz",
     metaTitle: "Terapia Vocal en Segovia | Entrenamiento de Voz | Alexandra Palacios",
-    metaDescription: "Terapia vocal para profesionales de la voz y personas con alteraciones vocales en Segovia. Disfonía, nódulos, rehabilitación vocal. Logopeda con +17 años.",
+    metaDescription: "Terapia vocal para profesionales de la voz y personas con alteraciones vocales en Segovia. Disfonía, nódulos, rehabilitación vocal. Logopeda con +19 años.",
     icon: "Mic",
     shortDescription: "Entrenamiento diseñado para profesionales de la voz o personas con alteraciones vocales causadas por lesión o problemas funcionales.",
     fullDescription: `
       <h2>Terapia vocal especializada</h2>
+      <p><strong>Ayudo a profesionales de la voz a llegar a final de semana con su voz de lunes.</strong></p>
       <p>La voz es nuestra herramienta de comunicación más importante y, para muchos profesionales, también es su herramienta de trabajo principal. Profesores, locutores, cantantes, actores, abogados, comerciales — todos ellos dependen de su voz a diario y están expuestos a un mayor riesgo de desarrollar problemas vocales.</p>
       <p>Mi terapia vocal está diseñada para dar herramientas prácticas y aplicables en el día a día, tanto para profesionales que quieren cuidar y optimizar su voz como para personas que ya presentan alteraciones vocales causadas por una lesión (nódulos, pólipos, edema) o por problemas funcionales (mala técnica vocal, sobreesfuerzo).</p>
 
@@ -195,7 +196,7 @@ export const services: Service[] = [
         answer: "Sí, de hecho es lo recomendable. En caso de lesiones (nódulos, pólipos), la terapia vocal logopédica suele ser complementaria al seguimiento con el otorrinolaringólogo."
       }
     ],
-    relatedServices: ["terapia-articulacion", "terapia-miofuncional", "paralisis-facial"],
+    relatedServices: ["terapia-miofuncional", "terapia-articulacion"],
     priceReference: "Desde 40€/sesión"
   },
 
@@ -255,135 +256,9 @@ export const services: Service[] = [
         answer: "Aunque es especialmente útil para profesionales de la voz, cualquier persona que quiera mejorar su forma de hablar puede beneficiarse. Si sientes que tu articulación no es clara o que te cuesta expresarte con fluidez, puedo ayudarte."
       }
     ],
-    relatedServices: ["terapia-vocal", "terapia-miofuncional", "paralisis-facial"],
+    relatedServices: ["terapia-vocal", "terapia-miofuncional"],
     priceReference: "Desde 40€/sesión"
   },
-
-  {
-    slug: "paralisis-facial",
-    title: "Rehabilitación de Parálisis Facial",
-    metaTitle: "Rehabilitación Parálisis Facial en Segovia | Alexandra Palacios Logopeda",
-    metaDescription: "Tratamiento de parálisis facial en Segovia. Recuperación de la movilidad y funcionalidad de la musculatura orofacial. Logopeda especialista con +17 años.",
-    icon: "Smile",
-    shortDescription: "Tratamiento para la recuperación de la movilidad y funcionalidad de la musculatura orofacial tras parálisis facial.",
-    fullDescription: `
-      <h2>Rehabilitación de la parálisis facial</h2>
-      <p>La parálisis facial es la pérdida de movilidad de los músculos de un lado de la cara. Puede ser causada por la parálisis de Bell, infecciones, cirugías, traumatismos o enfermedades neurológicas. Afecta no solo a la expresión facial, sino también a funciones básicas como cerrar el ojo, comer, beber y hablar.</p>
-      <p>En mi consulta de Segovia ofrezco tratamiento de rehabilitación facial centrado en recuperar la mayor funcionalidad posible de la musculatura afectada. Es una terapia que requiere paciencia y constancia, pero los resultados suelen ser muy positivos cuando se trabaja de forma adecuada.</p>
-
-      <h2>¿Cómo trabajo la rehabilitación facial?</h2>
-      <p>El tratamiento se basa en ejercicios específicos para cada grupo muscular afectado. Trabajamos la movilidad de los labios, las mejillas, los párpados y la frente con ejercicios progresivos que van aumentando en complejidad a medida que se recupera la función.</p>
-      <p>Además de los ejercicios de movilidad, abordo las dificultades funcionales asociadas: problemas de masticación y deglución por debilidad de los músculos de la boca, dificultades de articulación del habla y gestión de la saliva.</p>
-      <p>Es fundamental empezar la rehabilitación lo antes posible tras el diagnóstico. Cuanto más temprano se inicie el trabajo, mejores son las posibilidades de recuperación completa.</p>
-    `,
-    symptoms: [
-      "Pérdida de movilidad en un lado de la cara",
-      "Dificultad para cerrar un ojo o mover los labios",
-      "Asimetría facial visible",
-      "Dificultad para comer, beber o hablar",
-      "Escape de líquidos por un lado de la boca",
-      "Diagnóstico de parálisis de Bell u otra parálisis facial",
-      "Post-cirugía que ha afectado a nervios faciales"
-    ],
-    treatmentProcess: [
-      "Evaluación de la movilidad facial y las funciones afectadas",
-      "Diseño de un plan de ejercicios específicos por grupo muscular",
-      "Sesiones semanales de 40 minutos con ejercicios progresivos",
-      "Trabajo en funciones básicas: deglución, masticación, articulación",
-      "Ejercicios para realizar en casa entre sesiones",
-      "Seguimiento de la evolución y ajuste continuo del tratamiento"
-    ],
-    benefits: [
-      "Recuperación progresiva de la movilidad facial",
-      "Mejora de la simetría del rostro",
-      "Recuperación de funciones de masticación y deglución",
-      "Mayor claridad en la articulación del habla",
-      "Reducción de las molestias asociadas",
-      "Mejor calidad de vida y confianza"
-    ],
-    faq: [
-      {
-        question: "¿Cuánto tiempo tarda en recuperarse una parálisis facial?",
-        answer: "Depende de la causa y la gravedad. Una parálisis de Bell leve puede recuperarse en semanas con tratamiento. Casos más complejos pueden requerir varios meses de rehabilitación. La constancia con los ejercicios es clave."
-      },
-      {
-        question: "¿Cuándo debo empezar la rehabilitación?",
-        answer: "Lo antes posible. Cuanto más temprano se inicie la rehabilitación tras el diagnóstico, mejores son las posibilidades de recuperación completa. No esperes a que pase tiempo por si se recupera sola."
-      },
-      {
-        question: "¿La parálisis facial afecta a la deglución?",
-        answer: "Sí, la debilidad de los músculos de la boca y la cara puede dificultar la masticación y la deglución. Es una de las áreas que trabajo en la rehabilitación, junto con la movilidad facial y la articulación."
-      }
-    ],
-    relatedServices: ["terapia-miofuncional", "terapia-neurologica", "terapia-vocal"],
-    priceReference: "Desde 40€/sesión"
-  },
-
-  {
-    slug: "terapia-neurologica",
-    title: "Logopedia Neurológica",
-    metaTitle: "Logopedia Neurológica en Segovia | Post Ictus y Afasia | Alexandra Palacios",
-    metaDescription: "Logopedia neurológica en Segovia. Rehabilitación del lenguaje y habla tras ictus, afasia, disartria. Sesiones individuales y grupales. Logopeda con +17 años.",
-    icon: "Brain",
-    shortDescription: "Tratamiento de recuperación del lenguaje y articulación para personas con afasia o disartria tras ictus y/o enfermedad neurológica.",
-    fullDescription: `
-      <h2>Logopedia neurológica: recuperar la comunicación</h2>
-      <p>Cuando una persona sufre un ictus, un traumatismo craneoencefálico o una enfermedad neurológica, una de las consecuencias más frustrantes puede ser la pérdida o alteración de la capacidad de comunicarse. La afasia (dificultad para comprender o producir el lenguaje) y la disartria (dificultad para articular las palabras) son los trastornos más frecuentes.</p>
-      <p>En mi consulta de Segovia trabajo con pacientes neurológicos para recuperar la mayor funcionalidad posible en el lenguaje, el habla y la deglución. Es un trabajo que requiere perseverancia, pero los avances, aunque a veces lentos, son reales y significativos para la calidad de vida del paciente.</p>
-
-      <h2>Mi enfoque de tratamiento</h2>
-      <p>El tratamiento de logopedia neurológica comienza siempre con una evaluación completa que incluye una valoración neurológica específica con informe detallado. A partir de ahí, diseño un plan de intervención que puede incluir sesiones individuales, sesiones en grupo reducido o una combinación de ambas.</p>
-      <p>Las sesiones grupales son especialmente valiosas en la rehabilitación neurológica porque ofrecen al paciente la oportunidad de practicar la comunicación en un contexto social seguro y motivador, además de compartir experiencias con personas en situaciones similares.</p>
-
-      <h2>Áreas de trabajo</h2>
-      <p>En cada sesión trabajamos de forma integrada la comprensión y producción del lenguaje, la articulación y la claridad del habla, la estimulación oral y la deglución si está afectada. El objetivo es devolver al paciente la mayor autonomía comunicativa posible, adaptando los objetivos a sus capacidades y progresando a su ritmo.</p>
-    `,
-    symptoms: [
-      "Dificultad para encontrar o producir palabras tras un ictus",
-      "Problemas para comprender lo que le dicen",
-      "Habla poco clara o ininteligible (disartria)",
-      "Dificultad para leer o escribir tras daño neurológico",
-      "Problemas de deglución asociados a enfermedad neurológica",
-      "Diagnóstico de afasia, disartria o apraxia del habla",
-      "Deterioro del lenguaje por enfermedad neurodegenerativa"
-    ],
-    treatmentProcess: [
-      "Valoración neurológica completa con informe detallado (100€)",
-      "Diseño del plan de intervención personalizado",
-      "Sesiones individuales de 40 minutos (1 o 2 días/semana)",
-      "Opción de sesiones grupales reducidas (2-3 personas)",
-      "Entrenamiento del lenguaje, articulación y estimulación oral",
-      "Seguimiento y ajuste continuo según la evolución del paciente"
-    ],
-    benefits: [
-      "Recuperación progresiva de la capacidad comunicativa",
-      "Mejora de la articulación y la claridad del habla",
-      "Mayor autonomía en la comunicación diaria",
-      "Interacción social en sesiones grupales",
-      "Rehabilitación de la deglución si está afectada",
-      "Apoyo emocional y motivacional durante el proceso"
-    ],
-    faq: [
-      {
-        question: "¿Trabaja con pacientes con daño neurológico?",
-        answer: "Sí, tengo experiencia trabajando con pacientes que han sufrido ictus, traumatismos craneoencefálicos y otras afecciones neurológicas que afectan al lenguaje y la deglución."
-      },
-      {
-        question: "¿Cuánto cuesta el tratamiento neurológico?",
-        answer: "La valoración neurológica con informe es de 100€. Las sesiones individuales (1 día/semana) son 40€, dos días/semana 75€. Las sesiones grupales (2-3 personas) son 35€/persona. Todas las sesiones son de 40 minutos."
-      },
-      {
-        question: "¿Las sesiones grupales son efectivas?",
-        answer: "Sí, son un complemento muy valioso al trabajo individual. Permiten practicar la comunicación en un contexto social, compartir experiencias con otros pacientes y mantener la motivación. Los grupos son reducidos (2-3 personas) para garantizar atención personalizada."
-      },
-      {
-        question: "¿Se puede recuperar el habla después de un ictus?",
-        answer: "En muchos casos sí, con un tratamiento adecuado y constante. La recuperación depende de la gravedad del daño, la zona afectada y la dedicación al tratamiento. Cuanto antes se empiece la rehabilitación, mejores son los resultados."
-      }
-    ],
-    relatedServices: ["terapia-miofuncional", "paralisis-facial", "terapia-articulacion"],
-    priceReference: "Valoración: 100€ | Individual: desde 40€ | Grupal: 35€/persona"
-  }
 ];
 
 export function getServiceBySlug(slug: string): Service | undefined {

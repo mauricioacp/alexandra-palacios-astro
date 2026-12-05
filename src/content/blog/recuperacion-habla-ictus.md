@@ -3,14 +3,14 @@ title: "Recuperación del habla después de un ictus"
 description: "Guía sobre la rehabilitación del habla y el lenguaje tras un accidente cerebrovascular. Qué esperar del proceso, tipos de afasia y cómo ayuda la logopedia."
 date: 2026-02-03
 category: "Neurología"
-relatedServices: ["terapia-neurologica", "terapia-miofuncional"]
+relatedServices: ["terapia-miofuncional"]
 ---
 
 ## Cuando las palabras desaparecen
 
 Pocas experiencias son tan angustiantes como ver a un ser querido que no puede hablar, que no encuentra las palabras o que dice cosas sin sentido después de un ictus. Es una situación que genera mucha incertidumbre y miedo en las familias: ¿volverá a hablar? ¿será como antes? ¿cuánto tiempo llevará?
 
-Como logopeda con más de 17 años de experiencia en rehabilitación neurológica, quiero explicarte qué ocurre con el habla y el lenguaje tras un accidente cerebrovascular, qué tipos de dificultades pueden aparecer y cómo la logopedia ayuda en la recuperación. Porque sí, hay mucho que se puede hacer, y cuanto antes se empiece, mejor.
+Como logopeda con más de 19 años de experiencia en rehabilitación neurológica, quiero explicarte qué ocurre con el habla y el lenguaje tras un accidente cerebrovascular, qué tipos de dificultades pueden aparecer y cómo la logopedia ayuda en la recuperación. Porque sí, hay mucho que se puede hacer, y cuanto antes se empiece, mejor.
 
 ## ¿Qué le pasa al cerebro durante un ictus?
 

@@ -8,7 +8,7 @@ relatedServices: ["terapia-miofuncional", "terapia-articulacion"]
 
 ## ¿Cuándo debo preocuparme por el desarrollo de mi hijo?
 
-Como logopeda con más de 17 años de experiencia, una de las preguntas que más escucho de los padres es: "¿Es normal lo que hace mi hijo o debería preocuparme?" Mi consejo siempre es el mismo: si sientes que algo no es acorde a su edad, consulta. Una valoración a tiempo puede descartar problemas y, sobre todo, tranquilizar.
+Como logopeda con más de 19 años de experiencia, una de las preguntas que más escucho de los padres es: "¿Es normal lo que hace mi hijo o debería preocuparme?" Mi consejo siempre es el mismo: si sientes que algo no es acorde a su edad, consulta. Una valoración a tiempo puede descartar problemas y, sobre todo, tranquilizar.
 
 No se trata de comparar a tu hijo con otros niños constantemente, sino de estar atento a ciertas señales que pueden indicar que necesita apoyo profesional.
 

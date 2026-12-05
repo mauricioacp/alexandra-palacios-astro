@@ -1,6 +1,6 @@
 ---
 title: "Ejercicios de logopedia para hacer en casa"
-description: "Ejercicios sencillos de logopedia que puedes practicar en casa para complementar tu tratamiento. Guía profesional de una logopeda con +17 años de experiencia."
+description: "Ejercicios sencillos de logopedia que puedes practicar en casa para complementar tu tratamiento. Guía profesional de una logopeda con +19 años de experiencia."
 date: 2026-02-17
 category: "Consejos"
 relatedServices: ["terapia-miofuncional", "terapia-vocal"]
@@ -8,7 +8,7 @@ relatedServices: ["terapia-miofuncional", "terapia-vocal"]
 
 ## ¿Por qué practicar logopedia en casa?
 
-Llevo más de 17 años trabajando como logopeda y hay algo que siempre digo a mis pacientes en la primera sesión: lo que hacemos en consulta es importante, pero lo que haces en casa marca la diferencia. La terapia logopédica funciona mejor cuando existe un compromiso diario, aunque sean solo 10 o 15 minutos de práctica.
+Llevo más de 19 años trabajando como logopeda y hay algo que siempre digo a mis pacientes en la primera sesión: lo que hacemos en consulta es importante, pero lo que haces en casa marca la diferencia. La terapia logopédica funciona mejor cuando existe un compromiso diario, aunque sean solo 10 o 15 minutos de práctica.
 
 Quiero ser clara desde el principio: estos ejercicios están pensados para complementar un tratamiento profesional, no para sustituirlo. Cada persona tiene unas necesidades específicas y un profesional debe valorar qué ejercicios son los más adecuados en cada caso. Dicho esto, hay una serie de prácticas generales que pueden beneficiar a la mayoría de las personas que están en tratamiento logopédico.
 

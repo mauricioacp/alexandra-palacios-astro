@@ -10,7 +10,7 @@ relatedServices: ["terapia-miofuncional", "terapia-articulacion"]
 
 Un niño con la boca abierta puede parecer algo sin importancia. Quizás pienses que es un gesto, una costumbre o simplemente que está resfriado. Pero cuando un niño respira habitualmente por la boca en lugar de por la nariz, estamos ante un problema que afecta mucho más de lo que parece: al desarrollo de su cara, a su sueño, a su rendimiento escolar, a su alimentación y a su habla.
 
-Como logopeda con más de 17 años de experiencia, la respiración bucal es uno de los motivos de consulta que más ha crecido en los últimos años. Y en muchos casos, los padres llegan a mi consulta por otro motivo (problemas de pronunciación, deglución atípica, ronquidos) y descubrimos que la raíz del problema es una respiración bucal que lleva años sin diagnosticar.
+Como logopeda con más de 19 años de experiencia, la respiración bucal es uno de los motivos de consulta que más ha crecido en los últimos años. Y en muchos casos, los padres llegan a mi consulta por otro motivo (problemas de pronunciación, deglución atípica, ronquidos) y descubrimos que la raíz del problema es una respiración bucal que lleva años sin diagnosticar.
 
 ## ¿Qué es la respiración bucal?
 
